@@ -1,0 +1,119 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+Java compiler version 21 has deprecated support for compiling with source/target version 8.
+Try one of the following options:
+    1. [Recommended] Set a lower Java compiler version (using Java toolchain)
+    2. Set a higher source/target version
+    3. If you don't want to use Java toolchain, try using a lower version of the JDK running the build
+       (e.g., by setting the `JAVA_HOME` environment variable or the `org.gradle.java.home` Gradle property)
+For more details on how to configure these settings, see https://developer.android.com/build/jdks.
+./gradlew.bat : warning: 
+[options] source value 8 
+is obsolete and will be 
+removed in a future 
+release
+At line:1 char:1
++ ./gradlew.bat 
+assembleDebug 
+--console=plain > 
+build_output2.txt 2>&1; 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (w  
+  arning: [optio... fut   
+ ure release:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+warning: [options] target 
+value 8 is obsolete and 
+will be removed in a 
+future release
+warning: [options] To 
+suppress warnings about 
+obsolete options, use 
+-Xlint:-options.
+C:\Users\amitk\AndroidStud
+ioProjects\MADAssignment2\
+app\src\main\java\com\exam
+ple\madassignment2\MainAct
+ivity.java:272: error: 
+cannot find symbol
+                
+Toast.makeText(this, 
+"Device motion detected", 
+Toast.show).show();
+                          
+                          
+                ^
+  symbol:   variable show
+  location: class Toast
+C:\Users\amitk\AndroidStud
+ioProjects\MADAssignment2\
+app\src\main\java\com\exam
+ple\madassignment2\NotesLi
+stActivity.java:103: 
+error: cannot find symbol
+                
+Toast.makeText(this, 
+"Device motion detected", 
+Toast.show).show();
+                          
+                          
+                ^
+  symbol:   variable show
+  location: class Toast
+Note: C:\Users\amitk\Andro
+idStudioProjects\MADAssign
+ment2\app\src\main\java\co
+m\example\madassignment2\M
+ainActivity.java uses or 
+overrides a deprecated 
+API.
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+2 errors
+3 warnings
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugJavaWith
+Javac'.
+> Compilation failed; see 
+the compiler error output 
+for details.
+
+* Try:
+> Run with --info option 
+to get more log output.
+> Run with --scan to get 
+full insights.
+
+BUILD FAILED in 3s
+15 actionable tasks: 1 executed, 14 up-to-date

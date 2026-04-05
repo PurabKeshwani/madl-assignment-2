@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBg">#FFFFFF</color>
+    <color name="colorSurface">#F5F5F5</color>
+    <color name="colorAccent">#F5A623</color>
+    <color name="colorAccent2">#B8F542</color>
+    <color name="colorBlack">#111111</color>
+    <color name="colorText">#111111</color>
+    <color name="colorTextSub">#444444</color>
+    <color name="colorDanger">#FF3B3B</color>
+</resources>

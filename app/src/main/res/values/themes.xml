@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MADAssignment2" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Settings -->
+        <item name="android:windowBackground">@color/colorBg</item>
+        <item name="android:statusBarColor">@color/colorBlack</item>
+        
+        <!-- Base text colors -->
+        <item name="android:textColorPrimary">@color/colorText</item>
+        <item name="android:textColorSecondary">@color/colorTextSub</item>
+        
+        <!-- Typography: Using Monospace system font as requested -->
+        <item name="android:fontFamily">monospace</item>
+        <item name="buttonStyle">@style/Widget.MADAssignment2.Button</item>
+    </style>
+
+    <style name="Widget.MADAssignment2.Button" parent="Widget.AppCompat.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/colorText</item>
+    </style>
+</resources>
